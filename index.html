@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+  <title>BlockMind — AI + Web3</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    
+   </style>
+</head>
+<body>
+  <div class="container">
+    <!-- ================== HEADER ================== -->
+    <header>
+      <div class="brand" aria-hidden>
+        <!-- Logo SVG inline -->
+        <svg class="brand-logo" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BlockMind logo">
+          <defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#00E6FF"/><stop offset="1" stop-color="#00FF9D"/></linearGradient></defs>
+          <rect width="64" height="64" rx="12" fill="#071018"/>
+          <g transform="translate(6,6)">
+            <rect x="6" y="10" width="10" height="10" rx="2" fill="url(#lg)"/>
+            <rect x="22" y="6" width="12" height="12" rx="2" fill="url(#lg)"/>
+            <rect x="40" y="14" width="10" height="10" rx="2" fill="url(#lg)"/>
+            <path d="M10 18 C36 44 48 4 56 18" stroke="url(#lg)" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+          </g>
+        </svg>
+        <div>
+          <div class="brand-title">BlockMind</div>
+          <div class="brand-sub">AI + Web3 Token</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#launch">Launch</a>
+        <a href="#team">Team</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================== HERO ================== -->
+      <section class="hero" id="hero">
+        <div>
+          <h1 class="hero-title">Intelligence on the Blockchain</h1>
+          <p class="hero-desc">
+BlockMind conecta modelos de IA com infraestruturas descentralizadas para criar serviços privados, escaláveis e tokenizados.</p>
+          <div class="hero-ctas">
+            <button class="btn primary" id="buyBtn">Buy Token</button>
+            <button class="btn ghost" id="wpBtn">Whitepaper</button>
+          </div>
+
+          <div class="benefits">
+            <div class="benefit"><h4>Security</h4><div class="muted">On-chain & distributed infrastructure auditing</div></div>
+            <div class="benefit"><h4>Intelligence</h4><div class="muted">Optimized models and differential privacy</div></div>
+            <div class="benefit"><h4>Scalability</h4><div class="muted">Pipelines off-chain com settlement on-chain</div></div>
+          </div>
+        </div>
+
+        <div class="neural-pane" aria-hidden>
+          <!-- Decorative neural svg -->
+          <svg class="neural-svg" viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+            <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#00E6FF"/><stop offset="1" stop-color="#00FF9D"/></linearGradient></defs>
+            <rect x="28" y="60" width="34" height="34" rx="6" fill="#071018" stroke="url(#g1)" stroke-width="3"/>
+            <rect x="120" y="38" width="44" height="44" rx="8" fill="#071018" stroke="url(#g1)" stroke-width="3"/>
+            <rect x="220" y="78" width="30" height="30" rx="5" fill="#071018" stroke="url(#g1)" stroke-width="3"/>
+            <rect x="300" y="18" width="34" height="34" rx="6" fill="#071018" stroke="url(#g1)" stroke-width="3"/>
+            <path class="conn" d="M62 76 C120 150 200 30 324 35" stroke="url(#g1)" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+            <path class="conn" d="M146 60 C190 110 240 54 262 92" stroke="url(#g1)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <circle class="node" cx="150" cy="120" r="5" fill="url(#g1)"/>
+            <circle class="node" cx="98" cy="86" r="5" fill="url(#g1)"/>
+            <circle class="node" cx="250" cy="56" r="5" fill="url(#g1)"/>
+            <circle class="node" cx="320" cy="100" r="5" fill="url(#g1)"/>
+          </svg>
+          <div class="spark s1"></div>
+          <div class="spark s2"></div>
+          <div class="spark s3"></div>
+          <div class="spark s4"></div>
+        </div>
+      </section>
+
+      <!-- ================== ABOUT ================== -->
+      <section id="about" class="about">
+        <div class="about-img">
+          <img src="IMG/d9c1c4b6-8cf8-47fc-9b95-5437b69cefc0-Photoroom.png" alt="BlockMind — IA & Blockchain">
+        </div>
+        <div>
+          <h2>About BlockMind</h2>
+          <p>BlockMind combines cutting-edge AI with decentralized infrastructure to deliver analytics, automation, and governance tools. Our goal is to democratize access to computational intelligence with on-chain transparency and real utility through the token.</p>
+          <ul class="about-list">
+            <li>Privacy and security by design (DP, ZK and constant audits)</li>
+            <li>Low latency with off-chain pipelines and on-chain settlement</li>
+            <li>Community and decentralized governance with clear incentives</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================== TOKENOMICS ================== -->
+      <section id="tokenomics" class="tokenomics">
+        <h2 style="color:var(--neon);margin:0 0 10px">Tokenomics</h2>
+        <div class="chart-wrap">
+          <canvas id="tokenChart" aria-label="Token distribution chart"></canvas>
+        </div>
+        <div class="token-cards">
+          <div class="tk-card"><h4>Total Supply</h4><div class="tk-val">1,000,000</div><p class="muted">Exemplo</p></div>
+          <div class="tk-card"><h4>Starting Price</h4><div class="tk-val">$0.05</div><p class="muted">Fictício</p></div>
+          <div class="tk-card"><h4>Network</h4><div class="tk-val">Ethereum</div><p class="muted">ERC-20 (exemplo)</p></div>
+          <div class="tk-card"><h4>Utility</h4><div class="tk-val">Access & Staking</div><p class="muted">APIs de IA</p></div>
+        </div>
+      </section>
+
+      <!-- ================== ROADMAP (PRINCIPAL) ================== -->
+      <section id="roadmap" class="roadmap">
+        <h2 style="color:var(--cyan)">Roadmap</h2>
+        <p class="roadmap-sub">Planned deliveries — focus on token utility and ecosystem expansion.</p>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Q1 2025 — Foundation</h3>
+              <p>Website launch, whitepaper, infrastructure testing, and start of pre-sales with a community program.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Q2 2025 — Liquidity and Partnerships</h3>
+              <p>Initial listing on DEXs, liquidity pool, integrations with Web3 projects and SDK for partners.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Q3 2025 — Platform AI</h3>
+              <p>Launch of the BlockMind AI platform (beta), model marketplace and integration with utility NFTs.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Q4 2025 — Global Scale</h3>
+              <p>Enterprise partnerships, listing on select CEXs, in-person events, and DAO expansion.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================== LAUNCH / COUNTDOWN ================== -->
+      <section id="launch" class="launch-section">
+        <h2>Official Launch</h2>
+        <div class="countdown" id="countdown">
+          <div class="timebox"><div class="num" id="days">00</div><div class="lbl">Dias</div></div>
+          <div class="timebox"><div class="num" id="hours">00</div><div class="lbl">Horas</div></div>
+          <div class="timebox"><div class="num" id="minutes">00</div><div class="lbl">Minutos</div></div>
+          <div class="timebox"><div class="num" id="seconds">00</div><div class="lbl">Segundos</div></div>
+        </div>
+        <div style="margin-top:18px"><button class="btn primary" id="buyNow">Comprar Token</button></div>
+      </section>
+
+      <!-- ================== TEAM ================== -->
+      <section id="team" class="team">
+        <h2>Our Team</h2>
+        <p class="muted" style="margin:0">Experience in AI, crypto, and global products.</p>
+        <div class="team-grid">
+          <div class="team-card">
+            <img src="https://i.pravatar.cc/150?img=12" alt="Ana Souza">
+            <h3>Ana Souza</h3>
+            <p>CEO and Founder</p>
+          </div>
+          <div class="team-card">
+            <img src="https://i.pravatar.cc/150?img=32" alt="Lucas Almeida">
+            <h3>Lucas Almeida</h3>
+            <p>CTO & Blockchain Architect</p>
+          </div>
+          <div class="team-card">
+            <img src="https://i.pravatar.cc/150?img=47" alt="Mariana Costa">
+            <h3>Mariana Costa</h3>
+            <p>AI Leader</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© 2025 BlockMind — Built with AI & Blockchain</div>
+      <div class="muted">Discord • Twitter • Telegram</div>
+    </footer>
+  </div>
+
+  <!-- ================== LIBS ================== -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- ================== JS ================== -->
+  <script>
+    // --------- Chart (doughnut) ---------
+    try {
+      const ctx = document.getElementById('tokenChart').getContext('2d');
+      new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: ['Público 40%', 'Equipe 30%', 'Reserva 30%'],
+          datasets: [{
+            data: [40,30,30],
+            backgroundColor: ['#00E6FF','#FF9AD6','#FFD36A'],
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { color: '#fff' } },
+            tooltip: { bodyColor: '#000' }
+          },
+          layout: { padding: 8 }
+        }
+      });
+    } catch(e){ console.warn('Chart error', e); }
+
+    // --------- Countdown ---------
+    const target = new Date('Dec 1, 2025 12:00:00 UTC').getTime();
+    const elDays = document.getElementById('days'),
+          elHours = document.getElementById('hours'),
+          elMinutes = document.getElementById('minutes'),
+          elSeconds = document.getElementById('seconds');
+
+    function tick(){
+      const now = Date.now();
+      let diff = Math.max(0, target - now);
+      const days = Math.floor(diff / (1000*60*60*24)); diff -= days*(1000*60*60*24);
+      const hours = Math.floor(diff / (1000*60*60)); diff -= hours*(1000*60*60);
+      const minutes = Math.floor(diff / (1000*60)); diff -= minutes*(1000*60);
+      const seconds = Math.floor(diff / 1000);
+      elDays.textContent = String(days).padStart(2,'0');
+      elHours.textContent = String(hours).padStart(2,'0');
+      elMinutes.textContent = String(minutes).padStart(2,'0');
+      elSeconds.textContent = String(seconds).padStart(2,'0');
+
+      if (target - now <= 0) {
+        clearInterval(timerInterval);
+        document.getElementById('countdown').innerHTML =
+          '<div class="timebox"><div class="num">00</div><div class="lbl">Lançado</div></div>';
+      }
+    }
+    tick();
+    const timerInterval = setInterval(tick, 1000);
+
+    // --------- Animação suave: Roadmap + About ao entrar na tela ---------
+    const observer = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){ entry.target.classList.add('show'); }
+      });
+    }, {threshold: 0.18});
+
+    document.querySelectorAll('.timeline-item').forEach(el=>observer.observe(el));
+
+    // --------- SVG path draw (hero) ---------
+    document.querySelectorAll('.conn').forEach((path,i)=>{
+      try {
+        const len = path.getTotalLength();
+        path.style.strokeDasharray = len;
+        path.style.strokeDashoffset = len;
+        setTimeout(()=>{
+          path.style.transition = 'stroke-dashoffset 1.1s ease ' + (0.2+i*0.18) + 's';
+          path.style.strokeDashoffset = '0';
+        }, 220 + i*120);
+      } catch(e){}
+    });
+
+    // --------- Node pulse ---------
+    document.querySelectorAll('.node').forEach((n,i)=>{
+      try {
+        n.animate([{transform:'scale(0.9)'},{transform:'scale(1.08)'},{transform:'scale(0.9)'}],
+          {duration:1800 + i*220,iterations:Infinity,easing:'ease-in-out'});
+      } catch(e){}
+    });
+
+    // --------- Botões (placeholders) ---------
+    document.getElementById('wpBtn').addEventListener('click', ()=>{
+      const w = window.open('about:blank','_blank');
+      w.document.write('<h2>BlockMind — Whitepaper (placeholder)</h2><p>Substitua por seu whitepaper real.</p>');
+    });
+    document.getElementById('buyBtn').addEventListener('click', ()=> alert('Comprar Token — placeholder (integração wallet necessária)'));
+    document.getElementById('buyNow').addEventListener('click', ()=> alert('Comprar Token — placeholder (integração wallet necessária)'));
+  </script>
+</body>
+</html>
